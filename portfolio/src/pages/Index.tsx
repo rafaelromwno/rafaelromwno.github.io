@@ -38,31 +38,37 @@ const Index = () => {
         <Navigation activeSection={activeSection} />
 
         <main className="flex flex-col items-center w-full font-barlow">
-          
+
           <HeroSection scrollToSection={scrollToSection} />
+
           <ServicesSection
             visible={visibleSections.services}
             active={activeSection === "services"}
             scrollToSection={scrollToSection}
           />
+
           <ProjectsSection
             visible={visibleSections.projects}
             active={activeSection === "projects"}
           />
+
           <AboutSection
             visible={visibleSections.about}
             active={activeSection === "about"}
             scrollToSection={scrollToSection}
           />
+
           <SkillsSection
             visible={visibleSections.skills}
             active={activeSection === "skills"}
           />
+
           <TestimonialsSection
             visible={visibleSections.testimonials}
             active={activeSection === "testimonials"}
             scrollToSection={scrollToSection}
           />
+          
           <FAQSection
             visible={visibleSections.faq}
             active={activeSection === "faq"}
