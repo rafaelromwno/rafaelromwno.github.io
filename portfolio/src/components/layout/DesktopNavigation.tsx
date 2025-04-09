@@ -14,17 +14,38 @@ export const DesktopNavigation: React.FC<DesktopNavigationProps> = ({
     <div className="flex w-full items-center justify-between text-xs text-customBlack dark:text-white font-semibold py-4 px-4">
       <ul className="flex items-center gap-8">
         <li>
-          <a href="#home" onClick={() => scrollToSection("home")} className={getNavLinkClass("home")}>
+          <a
+            href="#home"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("home");
+            }}
+            className={getNavLinkClass("home")}
+          >
             INÍCIO
           </a>
         </li>
         <li>
-          <a href="#services" onClick={() => scrollToSection("services")} className={getNavLinkClass("services")}>
+          <a
+            href="#services"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("services");
+            }}
+            className={getNavLinkClass("services")}
+          >
             SERVIÇOS
           </a>
         </li>
         <li>
-          <a href="#projects" onClick={() => scrollToSection("projects")} className={getNavLinkClass("projects")}>
+          <a
+            href="#projects"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("projects");
+            }}
+            className={getNavLinkClass("projects")}
+          >
             PROJETOS
           </a>
         </li>
@@ -36,17 +57,38 @@ export const DesktopNavigation: React.FC<DesktopNavigationProps> = ({
 
       <ul className="flex items-center gap-8">
         <li>
-          <a href="#about" onClick={() => scrollToSection("about")} className={getNavLinkClass("about")}>
+          <a
+            href="#about"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("about");
+            }}
+            className={getNavLinkClass("about")}
+          >
             SOBRE MIM
           </a>
         </li>
         <li>
-          <a href="#skills" onClick={() => scrollToSection("skills")} className={getNavLinkClass("skills")}>
+          <a
+            href="#skills"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("skills");
+            }}
+            className={getNavLinkClass("skills")}
+          >
             HABILIDADES
           </a>
         </li>
         <li>
-          <a href="#faq" onClick={() => scrollToSection("faq")} className={getNavLinkClass("faq")}>
+          <a
+            href="#faq"
+            onClick={(e) => {
+              e.preventDefault();
+              scrollToSection("faq");
+            }}
+            className={getNavLinkClass("faq")}
+          >
             FAQ
           </a>
         </li>
