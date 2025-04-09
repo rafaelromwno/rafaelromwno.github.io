@@ -7,7 +7,7 @@ const BackToTopButton = ({ showBackToTop, scrollToTop }: { showBackToTop: boolea
   return (
     <Button
       onClick={scrollToTop}
-      className="fixed bottom-11 left-5 z-50 rounded-full p-3 bg-customBlue text-white shadow-lg hover:bg-customBlue/90 transition duration-300 ease-in-out dark:bg-gray-700 dark:hover:bg-gray-600"
+      className="fixed bottom-12 left-4 z-50 rounded-full p-3 bg-customBlue text-white shadow-lg hover:bg-customBlue/90 transition duration-300 ease-in-out dark:bg-gray-700 dark:hover:bg-gray-600"
       size="icon"
       variant="outline"
       aria-label="Back to top"
