@@ -1,0 +1,6 @@
+# permite que todos os bots rastreiem o site
+User-agent: *
+Allow: /
+
+# especifica o caminho para o sitemap
+Sitemap: https://www.seusite.com/sitemap.xml
