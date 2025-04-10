@@ -15,7 +15,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ scrollToSection }) => 
                 <h1 className="text-foreground text-2xl sm:text-4xl lg:text-5xl font-bold max-w-[90%] md:max-w-2xl mt-10 leading-tight text-center">
                     <Typewriter
                         words={[
-                            'QUE TAL TRANSFORMAR A SUA <span style="color: #0039a6;">IDEIA</span> EM <span style="color: #0039a6;">REALIDADE</span>?',
+                            'QUE TAL TRANSFORMAR A SUA IDEIA EM REALIDADE?',
                         ]}
                         loop={1}
                         typeSpeed={50}
@@ -23,6 +23,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ scrollToSection }) => 
                         cursor
                         cursorStyle="|"
                         cursorBlinking={true}
+                        cursorColor="#3B82F6"
                     />
                 </h1>
                 <p className="text-muted-foreground text-base sm:text-lg font-medium max-w-[90%] md:max-w-lg mt-6 leading-relaxed text-center">
