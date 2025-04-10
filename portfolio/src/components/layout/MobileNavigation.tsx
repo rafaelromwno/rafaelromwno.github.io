@@ -17,26 +17,42 @@ export const MobileNavigation: React.FC<MobileNavigationProps> = ({
     getNavLinkClass,
 }) => {
     return (
-        <div className="flex w-full items-center justify-between text-xs text-customBlack dark:text-white font-semibold py-4 px-4">
-            <h1 className="text-customBlack dark:text-white text-center text-[15px] font-semibold whitespace-nowrap">
+        <div
+            className="flex w-full items-center justify-between text-xs text-customBlack dark:text-white font-semibold py-4 px-4"
+            aria-label="Navegação móvel"
+        >
+            {/* Nome do site */}
+            <h1
+                className="text-customBlack dark:text-white text-center text-[15px] font-semibold whitespace-nowrap"
+                aria-label="Nome do site: Rafael Romano Silva"
+            >
                 RAFAEL ROMANO SILVA
             </h1>
 
+            {/* Botões de navegação e tema */}
             <div className="flex items-center gap-4">
-                <ThemeToggle />
+                <ThemeToggle aria-label="Alternar tema claro/escuro" />
                 <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>
                     <SheetTrigger asChild>
-                        <button className="p-2 hover:bg-accent rounded-md transition-colors" aria-label="Abrir menu">
-                            <Menu size={24} />
+                        <button
+                            className="p-2 hover:bg-accent rounded-md transition-colors"
+                            aria-label="Abrir menu de navegação"
+                        >
+                            <Menu size={24} aria-hidden="true" />
                         </button>
                     </SheetTrigger>
-                    <SheetContent side="right" className="pt-10">
+                    <SheetContent
+                        side="right"
+                        className="pt-10"
+                        aria-label="Menu de navegação"
+                    >
                         <ul className="flex flex-col space-y-6 text-base">
                             <li>
                                 <a
                                     href="#home"
                                     onClick={(e) => handleNavClick(e, "home")}
                                     className={getNavLinkClass("home")}
+                                    aria-label="Ir para a seção Início"
                                 >
                                     INÍCIO
                                 </a>
@@ -46,6 +62,7 @@ export const MobileNavigation: React.FC<MobileNavigationProps> = ({
                                     href="#services"
                                     onClick={(e) => handleNavClick(e, "services")}
                                     className={getNavLinkClass("services")}
+                                    aria-label="Ir para a seção Serviços"
                                 >
                                     SERVIÇOS
                                 </a>
@@ -55,6 +72,7 @@ export const MobileNavigation: React.FC<MobileNavigationProps> = ({
                                     href="#projects"
                                     onClick={(e) => handleNavClick(e, "projects")}
                                     className={getNavLinkClass("projects")}
+                                    aria-label="Ir para a seção Projetos"
                                 >
                                     PROJETOS
                                 </a>
@@ -64,6 +82,7 @@ export const MobileNavigation: React.FC<MobileNavigationProps> = ({
                                     href="#about"
                                     onClick={(e) => handleNavClick(e, "about")}
                                     className={getNavLinkClass("about")}
+                                    aria-label="Ir para a seção Sobre Mim"
                                 >
                                     SOBRE MIM
                                 </a>
@@ -73,6 +92,7 @@ export const MobileNavigation: React.FC<MobileNavigationProps> = ({
                                     href="#skills"
                                     onClick={(e) => handleNavClick(e, "skills")}
                                     className={getNavLinkClass("skills")}
+                                    aria-label="Ir para a seção Habilidades"
                                 >
                                     HABILIDADES
                                 </a>
@@ -82,6 +102,7 @@ export const MobileNavigation: React.FC<MobileNavigationProps> = ({
                                     href="#faq"
                                     onClick={(e) => handleNavClick(e, "faq")}
                                     className={getNavLinkClass("faq")}
+                                    aria-label="Ir para a seção FAQ"
                                 >
                                     FAQ
                                 </a>

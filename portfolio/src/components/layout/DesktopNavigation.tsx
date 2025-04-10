@@ -11,7 +11,11 @@ export const DesktopNavigation: React.FC<DesktopNavigationProps> = ({
   getNavLinkClass,
 }) => {
   return (
-    <div className="flex w-full items-center justify-between text-xs text-customBlack dark:text-white font-semibold py-4 px-4">
+    <nav
+      className="flex w-full items-center justify-between text-xs text-customBlack dark:text-white font-semibold py-4 px-4"
+      aria-label="Navegação principal"
+    >
+      {/* Links de navegação à esquerda */}
       <ul className="flex items-center gap-8">
         <li>
           <a
@@ -21,6 +25,7 @@ export const DesktopNavigation: React.FC<DesktopNavigationProps> = ({
               scrollToSection("home");
             }}
             className={getNavLinkClass("home")}
+            aria-label="Ir para a seção Início"
           >
             INÍCIO
           </a>
@@ -33,6 +38,7 @@ export const DesktopNavigation: React.FC<DesktopNavigationProps> = ({
               scrollToSection("services");
             }}
             className={getNavLinkClass("services")}
+            aria-label="Ir para a seção Serviços"
           >
             SERVIÇOS
           </a>
@@ -45,16 +51,22 @@ export const DesktopNavigation: React.FC<DesktopNavigationProps> = ({
               scrollToSection("projects");
             }}
             className={getNavLinkClass("projects")}
+            aria-label="Ir para a seção Projetos"
           >
             PROJETOS
           </a>
         </li>
       </ul>
 
-      <h1 className="text-customBlack dark:text-white text-center text-[15px] font-semibold whitespace-nowrap">
+      {/* Nome do site */}
+      <h1
+        className="text-customBlack dark:text-white text-center text-[15px] font-semibold whitespace-nowrap"
+        aria-label="Nome do site: Rafael Romano Silva"
+      >
         RAFAEL ROMANO SILVA
       </h1>
 
+      {/* Links de navegação à direita */}
       <ul className="flex items-center gap-8">
         <li>
           <a
@@ -64,6 +76,7 @@ export const DesktopNavigation: React.FC<DesktopNavigationProps> = ({
               scrollToSection("about");
             }}
             className={getNavLinkClass("about")}
+            aria-label="Ir para a seção Sobre Mim"
           >
             SOBRE MIM
           </a>
@@ -76,6 +89,7 @@ export const DesktopNavigation: React.FC<DesktopNavigationProps> = ({
               scrollToSection("skills");
             }}
             className={getNavLinkClass("skills")}
+            aria-label="Ir para a seção Habilidades"
           >
             HABILIDADES
           </a>
@@ -88,14 +102,15 @@ export const DesktopNavigation: React.FC<DesktopNavigationProps> = ({
               scrollToSection("faq");
             }}
             className={getNavLinkClass("faq")}
+            aria-label="Ir para a seção FAQ"
           >
             FAQ
           </a>
         </li>
         <li>
-          <ThemeToggle />
+          <ThemeToggle aria-label="Alternar tema claro/escuro" />
         </li>
       </ul>
-    </div>
+    </nav>
   );
 };
