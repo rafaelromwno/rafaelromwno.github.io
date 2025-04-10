@@ -1,6 +1,4 @@
 import React from "react";
-import { NavigationFooter } from "./NavigationFooter";
-
 
 export const Footer = () => {
   return (
@@ -15,9 +13,6 @@ export const Footer = () => {
       >
         RAFAEL ROMANO SILVA © 2025
       </div>
-
-      {/* Links de navegação adicionais */}
-      <NavigationFooter />
 
     </footer>
   );
