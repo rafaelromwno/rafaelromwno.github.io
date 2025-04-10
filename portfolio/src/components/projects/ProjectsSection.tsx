@@ -15,7 +15,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ visible, activ
             aria-labelledby="projects-title"
             aria-describedby="projects-description"
         >
-            {/* Título da seção */}
+            {/* section title - projects */}
             <h2
                 id="projects-title"
                 className="text-foreground text-4xl font-semibold text-center"
@@ -23,7 +23,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ visible, activ
                 # projetos em destaque
             </h2>
 
-            {/* Descrição da seção */}
+            {/* description */}
             <p
                 id="projects-description"
                 className="text-muted-foreground text-[15px] font-medium text-center w-full max-w-md mt-[15px] mx-auto px-4"
@@ -32,7 +32,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ visible, activ
                 tecnologias modernas para criar soluções eficientes e inovadoras.
             </p>
 
-            {/* Lista de projetos */}
+            {/* project list */}
             <div
                 className="w-full max-w-5xl mt-10 mx-auto px-4"
                 role="list"

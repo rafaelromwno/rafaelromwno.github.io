@@ -18,7 +18,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ visible, activ
             aria-labelledby="services-title"
             aria-describedby="services-description"
         >
-            {/* Título da seção */}
+            {/* section title */}
             <h2
                 id="services-title"
                 className="text-foreground text-4xl font-semibold text-center tracking-wide"
@@ -26,7 +26,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ visible, activ
                 # como posso contribuir para o seu projeto?
             </h2>
 
-            {/* Descrição da seção */}
+            {/* description */}
             <p
                 id="services-description"
                 className="text-muted-foreground text-[15px] font-medium text-center w-full max-w-md mt-[15px] mx-auto"
@@ -34,7 +34,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ visible, activ
                 Confira abaixo alguns dos serviços que posso oferecer para levar o seu projeto ao próximo nível
             </p>
 
-            {/* Lista de serviços */}
+            {/* services list */}
             <div
                 className="w-full max-w-4xl mt-20 grid grid-cols-1 md:grid-cols-2 gap-8"
                 role="list"
@@ -70,7 +70,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ visible, activ
                 </div>
             </div>
 
-            {/* Botão para rolar até os projetos */}
+            {/* call-to-action button -> to projects */}
             <div className="mt-16 text-center">
                 <Button
                     onClick={() => scrollToSection("projects")}

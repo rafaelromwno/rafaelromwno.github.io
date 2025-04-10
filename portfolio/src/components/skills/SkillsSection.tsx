@@ -15,7 +15,7 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ visible, active })
             aria-labelledby="skills-title"
             aria-describedby="skills-description"
         >
-            {/* Título da seção */}
+            {/* section title - skills */}
             <h2
                 id="skills-title"
                 className="text-foreground text-4xl font-semibold text-center"
@@ -23,7 +23,7 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ visible, active })
                 # habilidades
             </h2>
 
-            {/* Descrição da seção */}
+            {/* description */}
             <p
                 id="skills-description"
                 className="text-muted-foreground text-[15px] font-medium text-center w-full max-w-md mt-3.5 mx-auto px-4"
@@ -31,7 +31,7 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ visible, active })
                 Esta seção detalha as tecnologias, ferramentas e linguagens que estou estudando e utilizando em meus projetos.
             </p>
 
-            {/* Lista de habilidades */}
+            {/* skill list */}
             <SkillSection />
         </section>
     );

@@ -10,13 +10,13 @@ export const NavigationFooter: React.FC<NavigationProps> = ({ activeSection = "h
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const scrollToSection = (id: string) => {
-    setIsMenuOpen(false); // Fecha o menu primeiro
+    setIsMenuOpen(false);
     setTimeout(() => {
       const section = document.getElementById(id);
       if (section) {
         section.scrollIntoView({ behavior: "smooth" });
       }
-    }, 300); // Aguarda o fechamento do menu
+    }, 300);
   };
 
   const getNavLinkClass = (sectionId: string) => {

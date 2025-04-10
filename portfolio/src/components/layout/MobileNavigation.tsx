@@ -21,7 +21,7 @@ export const MobileNavigation: React.FC<MobileNavigationProps> = ({
             className="flex w-full items-center justify-between text-xs text-customBlack dark:text-white font-semibold py-4 px-4"
             aria-label="Navegação móvel"
         >
-            {/* Nome do site */}
+            {/* logo */}
             <h1
                 className="text-customBlack dark:text-white text-center text-[15px] font-semibold whitespace-nowrap"
                 aria-label="Nome do site: Rafael Romano Silva"
@@ -29,7 +29,7 @@ export const MobileNavigation: React.FC<MobileNavigationProps> = ({
                 RAFAEL ROMANO SILVA
             </h1>
 
-            {/* Botões de navegação e tema */}
+            {/* navigation buttons and theme toggle */}
             <div className="flex items-center gap-4">
                 <ThemeToggle aria-label="Alternar tema claro/escuro" />
                 <Sheet open={isMenuOpen} onOpenChange={setIsMenuOpen}>

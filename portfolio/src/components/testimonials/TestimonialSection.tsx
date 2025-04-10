@@ -19,42 +19,50 @@ const Testimonial: React.FC<TestimonialProps> = ({ content, author, role, rating
       aria-describedby={`${author}-testimonial-content`}
     >
       <CardContent className="p-6 flex flex-col h-full">
-        {/* Avaliação com estrelas */}
+
+        {/* star rating */}
         <div className="mb-4 flex items-center gap-1" aria-label={`Avaliação: ${rating} de 5 estrelas`}>
           {Array.from({ length: rating }).map((_, i) => (
             <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" aria-hidden="true" />
           ))}
         </div>
 
-        {/* Conteúdo do depoimento */}
+        {/* testimonial content */}
         <div className="relative mb-6 flex-grow">
+
           <Quote
             className="absolute text-gray-200 dark:text-gray-700 h-6 w-6 -top-1 -left-4 transform -scale-x-100"
             aria-hidden="true"
           />
+
           <p
             id={`${author}-testimonial-content`}
             className="text-gray-700 dark:text-gray-300 relative z-10 ml-2 text-md italic"
           >
             "{content}"
           </p>
+
         </div>
 
-        {/* Informações do autor */}
+        {/* author information */}
         <div
           className="pt-2 border-t border-gray-100 dark:border-gray-700"
           aria-labelledby={`${author}-testimonial-title`}
         >
+
           <p
             id={`${author}-testimonial-title`}
             className="font-semibold text-gray-800 dark:text-white"
           >
             {author}
           </p>
+
           <p className="text-sm text-gray-500 dark:text-gray-400">
             {role} {company && `@ ${company}`}
           </p>
+          
         </div>
+
       </CardContent>
     </Card>
   );

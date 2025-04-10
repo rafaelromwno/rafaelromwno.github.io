@@ -8,7 +8,7 @@ export function ThemeToggle() {
   const { setTheme, theme } = useTheme();
   const [mounted, setMounted] = useState(false);
 
-  // Only render the toggle after component has mounted to avoid hydration errors
+  // only render the toggle after component has mounted to avoid hydration errors
   useEffect(() => {
     setMounted(true);
   }, []);

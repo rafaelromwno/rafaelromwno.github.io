@@ -8,7 +8,7 @@ interface FAQItemProps {
 
 const FAQItem: React.FC<FAQItemProps> = ({ question, answer }) => {
   const [isOpen, setIsOpen] = useState(false);
-  const id = question.replace(/\s+/g, "-").toLowerCase(); // Criando um ID baseado na pergunta
+  const id = question.replace(/\s+/g, "-").toLowerCase(); // creating an ID based on the question
 
   return (
     <article className="w-full max-w-2xl mt-4 px-4">

@@ -14,15 +14,16 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ scrollToSection }) => 
             aria-labelledby="hero-title"
             className="min-h-screen flex flex-col justify-center items-center text-center px-4 relative transition-all duration-700 ease-in-out"
         >
-            {/* Background decorativo */}
+            {/* background decorative */}
             <div
                 className="absolute inset-0 bg-gradient-to-b from-white via-gray-50 to-white dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 opacity-50 -z-10"
                 aria-hidden="true"
             ></div>
 
-            {/* Conteúdo principal */}
+            {/* main content */}
             <div className="animate-fade-in flex flex-col items-center">
-                {/* Título com Typewriter */}
+
+                {/* title with typewriter effect */}
                 <h1
                     id="hero-title"
                     className="text-foreground text-2xl sm:text-4xl lg:text-5xl font-bold max-w-[90%] md:max-w-2xl mt-10 leading-tight text-center"
@@ -39,7 +40,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ scrollToSection }) => 
                     />
                 </h1>
 
-                {/* Descrição */}
+                {/* description */}
                 <p
                     className="text-muted-foreground text-base sm:text-lg font-medium max-w-[90%] md:max-w-lg mt-6 leading-relaxed text-center"
                     aria-live="polite"
@@ -47,7 +48,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ scrollToSection }) => 
                     Vamos fazer acontecer juntos! Estou aqui para dedicar todo o meu esforço ao seu projeto e transformá-lo em realidade 😀
                 </p>
 
-                {/* Botões de navegação */}
+                {/* navigation buttons */}
                 <div className="flex flex-wrap gap-4 justify-center mt-10">
                     <Button
                         onClick={() => scrollToSection("services")}
@@ -68,7 +69,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ scrollToSection }) => 
                     </Button>
                 </div>
 
-                {/* Ícone de rolagem */}
+                {/* scroll icon -> services */}
                 <div
                     className="absolute bottom-10 animate-bounce cursor-pointer"
                     onClick={() => scrollToSection("services")}

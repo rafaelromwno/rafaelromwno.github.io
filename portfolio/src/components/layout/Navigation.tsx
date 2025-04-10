@@ -12,23 +12,27 @@ export const Navigation: React.FC<NavigationProps> = ({ activeSection = "home" }
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const scrollToSection = (id: string) => {
-    setIsMenuOpen(false); // Fecha o menu primeiro
+    setIsMenuOpen(false); // close the menu first
     setTimeout(() => {
       const section = document.getElementById(id);
       if (section) {
         section.scrollIntoView({ behavior: "smooth" });
       }
-    }, 300); // Aguarda o fechamento do menu
+    }, 300); // wait for the menu to close
   };
 
+
+  // function to handle navigation link click
   const handleNavClick = (event: React.MouseEvent, id: string) => {
-    event.preventDefault(); // Previne comportamento padrão
+    event.preventDefault(); // prevent default anchor click behavior
     scrollToSection(id);
   };
 
-  const getNavLinkClass = (sectionId: string) => {
-    return `transition-colors duration-300 hover:text-black dark:hover:text-white ${activeSection === sectionId ? "text-customBlue font-bold" : ""
-      }`;
+
+  // function to get the class name for each navigation link
+  const getNavLinkClass = (sectionId: string) => { 
+    return `transition-colors duration-300 hover:text-black dark:hover:text-white ${activeSection === sectionId ? "text-customBlue font-bold" : "" 
+      }`; 
   };
 
   return (

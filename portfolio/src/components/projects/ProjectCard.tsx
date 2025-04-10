@@ -24,7 +24,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
       aria-labelledby={`${title}-title`}
       aria-describedby={`${title}-description`}
     >
-      {/* Imagem do projeto */}
+      {/* project image */}
       <div className="h-[240px] w-full bg-gray-200 dark:bg-gray-700 overflow-hidden">
         <img
           src={image}
@@ -34,7 +34,7 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
         />
       </div>
 
-      {/* Conteúdo do projeto */}
+      {/* project content */}
       <div className="p-4 flex flex-col flex-grow">
         <div className="flex flex-col mb-4">
           <h3

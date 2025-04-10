@@ -15,7 +15,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({ visible, active }) => {
             className={`min-h-screen flex flex-col justify-center items-center w-full py-20 transition-all duration-700 ease-in-out ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
                 } ${active ? "scale-100" : "scale-98"}`}
         >
-            {/* Título da seção */}
+            {/* section title - faq */}
             <h2
                 id="faq-title"
                 className="text-foreground text-4xl font-semibold text-center"
@@ -23,10 +23,9 @@ export const FAQSection: React.FC<FAQSectionProps> = ({ visible, active }) => {
                 # perguntas frequentes
             </h2>
 
-            {/* Accordion de FAQ */}
             <FAQAccordion />
 
-            {/* Call-to-action final */}
+            {/* call-to-action button -> contact */}
             <div className="mt-16 text-center">
                 <p
                     className="text-muted-foreground mb-6"

@@ -23,6 +23,7 @@ const SkillItem: React.FC<SkillItemProps> = ({ icon, name }) => (
   </div>
 );
 
+/// define the skills object with categories and their respective skills
 const skills = {
   frontend: [
     { icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg", name: "html5" },

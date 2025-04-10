@@ -18,7 +18,7 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ visibl
             aria-labelledby="testimonials-title"
             aria-describedby="testimonials-description"
         >
-            {/* Título da seção */}
+            {/* section title - testimonials */}
             <h2
                 id="testimonials-title"
                 className="text-foreground text-4xl font-semibold text-center"
@@ -26,7 +26,7 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ visibl
                 # depoimentos
             </h2>
 
-            {/* Descrição da seção */}
+            {/* description */}
             <p
                 id="testimonials-description"
                 className="text-muted-foreground text-[15px] font-medium text-center w-full max-w-md mt-3.5 mx-auto px-4"
@@ -34,10 +34,10 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ visibl
                 O que meus clientes dizem sobre os projetos que desenvolvemos juntos.
             </p>
 
-            {/* Lista de depoimentos */}
+            {/* testimonial list */}
             <TestimonialSection />
 
-            {/* Botão de call-to-action */}
+            {/* call-to-action button -> faq */}
             <div className="mt-10 text-center">
                 <Button
                     onClick={() => scrollToSection("faq")}
