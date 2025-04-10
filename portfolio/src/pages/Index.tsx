@@ -84,9 +84,9 @@ const Index = () => {
           className="fixed bottom-12 left-5 z-50 rounded-full p-3 bg-customBlue text-white shadow-lg hover:bg-customBlue/90 transition duration-300 ease-in-out dark:bg-gray-700 dark:hover:bg-gray-600"
           size="icon"
           variant="outline"
-          aria-label="Back to top"
+          aria-label="Voltar ao topo da página"
         >
-          <ArrowUp className="h-6 w-6" />
+          <ArrowUp className="h-6 w-6" aria-hidden="true" />
         </Button>
       )}
 
