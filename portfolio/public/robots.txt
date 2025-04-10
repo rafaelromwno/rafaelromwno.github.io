@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # especifica o caminho para o sitemap
-Sitemap: https://www.seusite.com/sitemap.xml
+Sitemap: https://rafaelromanosilva.vercel.app/sitemap.xml
