@@ -1,4 +1,3 @@
-
 import React from "react";
 
 interface ServiceCardProps {
@@ -13,21 +12,41 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
   icon,
 }) => {
   return (
-    <div className="bg-white dark:bg-gray-800 shadow-2xl rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-500 transform hover:scale-105 hover:shadow-xl animate-fade-in">
-      
+    <div
+      className="bg-white dark:bg-gray-800 shadow-2xl rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-500 transform hover:scale-105 hover:shadow-xl animate-fade-in"
+      role="article"
+      aria-labelledby={`${title}-title`}
+      aria-describedby={`${title}-description`}
+    >
       {/* Ícone com gradiente */}
-      <div className="flex items-center justify-center w-[60px] h-[60px] rounded-xl bg-gradient-to-br from-[#0093E9] to-[#80D0C7] text-white transition-transform hover:rotate-6 duration-300">
+      <div
+        className="flex items-center justify-center w-[60px] h-[60px] rounded-xl bg-gradient-to-br from-[#0093E9] to-[#80D0C7] text-white transition-transform"
+        aria-hidden="true"
+      >
         {icon}
       </div>
 
       {/* Título */}
-      <h3 className="text-xl font-semibold mt-5 text-gray-900 dark:text-white">{title}</h3>
-      
+      <h3
+        id={`${title}-title`}
+        className="text-xl font-semibold mt-5 text-gray-900 dark:text-white"
+      >
+        {title}
+      </h3>
+
       {/* Descrição */}
-      <p className="text-sm text-gray-600 dark:text-gray-300 mt-4">{description}</p>
-      
+      <p
+        id={`${title}-description`}
+        className="text-sm text-gray-600 dark:text-gray-300 mt-4"
+      >
+        {description}
+      </p>
+
       {/* Hover indicator */}
-      <div className="w-10 h-1 bg-gradient-to-r from-[#0093E9] to-[#80D0C7] rounded-full mt-5 transition-all duration-300 transform origin-center scale-0 group-hover:scale-100"></div>
+      <div
+        className="w-10 h-1 bg-gradient-to-r from-[#0093E9] to-[#80D0C7] rounded-full mt-5 transition-all duration-300 transform origin-center scale-0 group-hover:scale-100"
+        aria-hidden="true"
+      ></div>
     </div>
   );
 };

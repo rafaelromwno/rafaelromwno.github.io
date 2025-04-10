@@ -1,4 +1,3 @@
-
 import React from "react";
 
 interface SkillItemProps {
@@ -7,8 +6,17 @@ interface SkillItemProps {
 }
 
 const SkillItem: React.FC<SkillItemProps> = ({ icon, name }) => (
-  <div className="flex items-center gap-3 mt-3">
-    <img src={icon} className="w-10 h-10 text-current" alt={name + " icon"} loading="lazy" />
+  <div
+    className="flex items-center gap-3 mt-3"
+    role="listitem"
+    aria-label={`Habilidade: ${name}`}
+  >
+    <img
+      src={icon}
+      className="w-10 h-10 text-current"
+      alt={`Ícone da habilidade ${name}`}
+      loading="lazy"
+    />
     <span className="text-md font-semibold text-customBlack dark:text-gray-200">
       {name.toLowerCase()}
     </span>
@@ -32,9 +40,8 @@ const skills = {
     { icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg", name: "express" },
     { icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sequelize/sequelize-original.svg", name: "sequelize" },
     { icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg", name: "firebase" }
-
   ],
-  ferramentas : [
+  ferramentas: [
     { icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg", name: "figma" },
     { icon: "https://cdn.simpleicons.org/git/F05032", name: "git" },
     { icon: "https://cdn.simpleicons.org/github/181717", name: "github" },
@@ -46,14 +53,29 @@ const skills = {
 
 export const SkillSection = () => {
   return (
-    <section className="w-full max-w-5xl mx-auto py-10 font-barlow flex justify-center items-center">
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-[104px] px-4 md:px-0 animate-fade-in">
+    <section
+      className="w-full max-w-5xl mx-auto py-10 font-barlow flex justify-center items-center"
+      aria-labelledby="skills-title"
+    >
+      <div
+        className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-[104px] px-4 md:px-0 animate-fade-in"
+        role="list"
+        aria-label="Categorias de habilidades"
+      >
         {Object.entries(skills).map(([category, skillList]) => (
-          <div key={category} className="bg-white dark:bg-gray-800/50 p-5 rounded-lg shadow-md hover:shadow-lg transition-all duration-300">
-            <h3 className="text-xl font-bold text-customBlack dark:text-white mb-4 text-left">
+          <div
+            key={category}
+            className="bg-white dark:bg-gray-800/50 p-5 rounded-lg shadow-md hover:shadow-lg transition-all duration-300"
+            role="listitem"
+            aria-labelledby={`${category}-title`}
+          >
+            <h3
+              id={`${category}-title`}
+              className="text-xl font-bold text-customBlack dark:text-white mb-4 text-left"
+            >
               @ {category}
             </h3>
-            <div className="flex flex-col gap-2">
+            <div className="flex flex-col gap-2" role="list">
               {skillList.map((skill) => (
                 <SkillItem key={skill.name} {...skill} />
               ))}
