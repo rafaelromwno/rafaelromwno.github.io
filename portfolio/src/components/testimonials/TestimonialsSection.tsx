@@ -15,23 +15,37 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ visibl
             id="testimonials"
             className={`min-h-screen flex flex-col justify-center items-center w-full py-20 transition-all duration-700 ease-in-out ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
                 } ${active ? "scale-100" : "scale-98"}`}
+            aria-labelledby="testimonials-title"
+            aria-describedby="testimonials-description"
         >
-            <h2 className="text-foreground text-4xl font-semibold text-center">
+            {/* Título da seção */}
+            <h2
+                id="testimonials-title"
+                className="text-foreground text-4xl font-semibold text-center"
+            >
                 # depoimentos
             </h2>
-            <p className="text-muted-foreground text-[15px] font-medium text-center w-full max-w-md mt-3.5 mx-auto px-4">
+
+            {/* Descrição da seção */}
+            <p
+                id="testimonials-description"
+                className="text-muted-foreground text-[15px] font-medium text-center w-full max-w-md mt-3.5 mx-auto px-4"
+            >
                 O que meus clientes dizem sobre os projetos que desenvolvemos juntos.
             </p>
+
+            {/* Lista de depoimentos */}
             <TestimonialSection />
 
-            {/* Call-to-action button */}
+            {/* Botão de call-to-action */}
             <div className="mt-10 text-center">
                 <Button
                     onClick={() => scrollToSection("faq")}
                     variant="outline"
                     className="border-customBlue text-customBlue hover:bg-customBlue/10 dark:border-blue-400 dark:text-blue-400"
+                    aria-label="Ir para a seção de Perguntas Frequentes"
                 >
-                    Perguntas Frequentes <ArrowUp className="h-4 w-4 rotate-90" />
+                    Perguntas Frequentes <ArrowUp className="h-4 w-4 rotate-90" aria-hidden="true" />
                 </Button>
             </div>
         </section>
