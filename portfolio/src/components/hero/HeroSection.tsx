@@ -69,15 +69,56 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ scrollToSection }) => 
                     </Button>
                 </div>
 
+                <div
+                    className="flex flex-wrap justify-center gap-8 text-sm sm:text-base text-muted-foreground font-semibold mt-10 mx-auto pb-16 sm:pb-10"
+                    aria-label="Links para redes sociais e contato"
+                >
+                    <a
+                        href="https://www.instagram.com/rafaelromwno/"
+                        className="hover:text-customBlue duration-500 flex items-center gap-2"
+                        aria-label="Visite meu perfil no Instagram: @rafaelromwno"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span>@rafaelromwno</span>
+                    </a>
+                    <a
+                        href="https://github.com/rafaelromwno"
+                        className="hover:text-customBlue duration-500 flex items-center gap-2"
+                        aria-label="Visite meu perfil no GitHub"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span>github</span>
+                    </a>
+                    <a
+                        href="https://www.linkedin.com/in/rafael-romano-silva/"
+                        className="hover:text-customBlue duration-500 flex items-center gap-2"
+                        aria-label="Visite meu perfil no LinkedIn"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span>linkedIn</span>
+                    </a>
+                    <a
+                        href="mailto:romanosilvarafael@gmail.com"
+                        className="hover:text-customBlue duration-500 flex items-center gap-2"
+                        aria-label="Envie-me um e-mail"
+                    >
+                        <span>email</span>
+                    </a>
+                </div>
+
                 {/* scroll icon -> services */}
                 <div
-                    className="absolute bottom-10 animate-bounce cursor-pointer"
+                    className="absolute bottom-4 sm:bottom-10 animate-bounce cursor-pointer"
                     onClick={() => scrollToSection("services")}
                     role="button"
                     aria-label="Role para a seção de serviços"
                 >
                     <ChevronDown size={32} className="text-customBlue" aria-hidden="true" />
                 </div>
+
             </div>
         </section>
     );

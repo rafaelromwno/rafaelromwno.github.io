@@ -34,7 +34,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({ visible, active }) => {
                     Tem um projeto em mente? Vamos conversar!
                 </p>
                 <a
-                    href="mailto:seuemail@exemplo.com" // Substitua pelo seu e-mail ou URL
+                    href="mailto:romanosilvarafael@gmail.com"
                     className="inline-flex items-center justify-center bg-customBlue hover:bg-customBlue/90 text-white group text-md font-medium px-6 py-3 rounded-lg transition"
                     aria-label="Entre em contato por e-mail"
                 >
