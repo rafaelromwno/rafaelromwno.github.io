@@ -36,7 +36,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ visible, activ
 
             {/* services list */}
             <div
-                className="w-full max-w-4xl mt-20 grid grid-cols-1 md:grid-cols-2 gap-8"
+                className="w-full max-w-4xl mt-20 grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch"
                 role="list"
                 aria-label="Lista de serviços oferecidos"
             >

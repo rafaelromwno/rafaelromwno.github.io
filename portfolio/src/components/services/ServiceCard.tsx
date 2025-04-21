@@ -13,7 +13,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
 }) => {
   return (
     <div
-      className="bg-white dark:bg-gray-800 shadow-2xl rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-500 transform hover:scale-105 hover:shadow-xl animate-fade-in"
+      className="bg-white dark:bg-gray-800 shadow-2xl rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-500 transform hover:scale-105 hover:shadow-xl animate-fade-in h-full"
       role="article"
       aria-labelledby={`${title}-title`}
       aria-describedby={`${title}-description`}
