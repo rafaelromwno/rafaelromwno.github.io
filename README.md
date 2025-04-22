@@ -4,7 +4,7 @@ Bem-vindo ao repositório do meu portfólio pessoal! Este projeto foi desenvolvi
 
 ## 🌟 Visite o Portfólio
 
-Acesse o portfólio online: <!--  [rafael.dev.br](https://rafael.dev.br/) -->
+Acesse o portfólio online: https://rafaelromanosilva.vercel.app
 
 ---
 
@@ -49,31 +49,7 @@ portfolio/
 ├── tailwind.config.ts     # Configuração do TailwindCSS
 ├── vite.config.ts         # Configuração do Vite
 └── tsconfig.json          # Configuração do TypeScript
-
----
-
-## 🚀 Como Rodar o Projeto
-
-Siga os passos abaixo para rodar o projeto localmente:
-
-1. **Clone o repositório**:
-   ```bash
-   git clone https://github.com/seu-usuario/projeto-meu-portfolio.git
-   cd projeto-meu-portfolio
-   ```
-
-2. **Instale as dependências**:
-   ```bash
-   npm install
-   ```
-
-3. **Inicie o servidor de desenvolvimento**:
-   ```bash
-   npm run dev
-   ```
-
-4. **Acesse no navegador**: O projeto estará disponível em [http://localhost:5173](http://localhost:5173).
-
+```
 ---
 
 ## 📝 Licença
