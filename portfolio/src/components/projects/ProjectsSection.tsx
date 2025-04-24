@@ -20,7 +20,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ visible, activ
                 id="projects-title"
                 className="text-foreground text-4xl font-semibold text-center"
             >
-                # projetos em destaque
+                # PROJETOS EM DESTAQUE
             </h2>
 
             {/* description */}

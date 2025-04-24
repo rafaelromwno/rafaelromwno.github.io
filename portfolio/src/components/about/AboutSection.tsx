@@ -21,7 +21,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ visible, active, scr
                 id="about-title"
                 className="text-foreground text-4xl font-semibold text-center tracking-wide"
             >
-                # sobre mim
+                # SOBRE MIM
             </h2>
 
             {/* blockquote */}

@@ -23,7 +23,7 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({ visible, activ
                 id="services-title"
                 className="text-foreground text-4xl font-semibold text-center tracking-wide"
             >
-                # como posso contribuir para o seu projeto?
+                # COMO POSSO CONTRIBUIR PARA O SEU PROJETO?
             </h2>
 
             {/* description */}
