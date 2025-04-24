@@ -21,9 +21,9 @@ export const TestimonialsSection: React.FC<TestimonialsSectionProps> = ({ visibl
             {/* section title - testimonials */}
             <h2
                 id="testimonials-title"
-                className="text-foreground text-4xl font-semibold text-center"
+                className="text-foreground  font-semibold text-center"
             >
-                # depoimentos
+                # DEPOIMENTOS
             </h2>
 
             {/* description */}

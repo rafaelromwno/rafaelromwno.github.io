@@ -20,7 +20,7 @@ export const SkillsSection: React.FC<SkillsSectionProps> = ({ visible, active })
                 id="skills-title"
                 className="text-foreground text-4xl font-semibold text-center"
             >
-                # habilidades
+                # HABILIDADES
             </h2>
 
             {/* description */}

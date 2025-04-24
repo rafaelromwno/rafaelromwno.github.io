@@ -20,7 +20,7 @@ export const FAQSection: React.FC<FAQSectionProps> = ({ visible, active }) => {
                 id="faq-title"
                 className="text-foreground text-4xl font-semibold text-center"
             >
-                # perguntas frequentes
+                # PERGUNTAS FREQUENTES
             </h2>
 
             <FAQAccordion />
