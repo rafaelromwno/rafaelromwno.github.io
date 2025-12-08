@@ -39,10 +39,10 @@ export const translations = {
   'nav.about': { pt: 'Sobre', en: 'About' },
   
   // hero
-  'hero.title': { pt: 'Pesquisador & Desenvolvedor', en: 'Researcher & Developer' },
+  'hero.title': { pt: 'Estudante & Desenvolvedor', en: 'Student & Developer' },
   'hero.description': { 
-    pt: 'Sou um pesquisador focado em machine learning e engenharia de software. Atualmente explorando a interseção entre IA e fluxos de desenvolvimento.',
-    en: "I'm a researcher focused on machine learning and software engineering. Currently exploring the intersection of AI and development workflows."
+    pt: 'Sou um estudante focado em machine learning e engenharia de software. Atualmente explorando a interseção entre IA e fluxos de desenvolvimento.',
+    en: "I'm a student focused on machine learning and software engineering. Currently exploring the intersection of AI and development workflows."
   },
   
   // projetos
@@ -62,47 +62,27 @@ export const translations = {
   
   // footer
   'footer.location': { pt: 'São Paulo, Brasil', en: 'São Paulo, Brazil' },
-  'footer.copyright': { pt: '© 2025 Rafael Romano Silva', en: '© 2025 Rafael Romano Silva' },
+  'footer.copyright': { pt: '© 2026 Rafael Romano Silva', en: '© 2026 Rafael Romano Silva' },
 };
 
 // social links
 export const socialLinks: SocialLink[] = [
-  { label: 'GitHub', url: 'https://github.com/rafaelromano' },
-  { label: 'LinkedIn', url: 'https://linkedin.com/in/rafaelromano' },
-  { label: 'Scholar', url: 'https://scholar.google.com' },
+  { label: 'GitHub', url: 'https://github.com/rafaelromwno' },
+  { label: 'LinkedIn', url: 'https://www.linkedin.com/in/rafael-romano-silva/' },
+  { label: 'Email', url: 'mailto:romanosilvarafael@gmail.com' },
 ];
 
 // publicacoes
 export const publications: Publication[] = [
   {
     title: {
-      pt: "Aplicações de Machine Learning no Desenvolvimento de Software Moderno",
-      en: "Machine Learning Applications in Modern Software Development"
+      pt: "Cidade Integra: uma plataforma digital participativa de gestão de denúncias urbanas",
+      en: "Cidade Integra: A Digital Platform for Participatory Management of Urban Complaints"
     },
-    venue: "Journal of Computer Science",
+    venue: "COPEX - Fatec Matão “Luiz Marchesan”",
     year: "2024",
-    authors: "R. Romano, S. Chen, M. Rodriguez",
-    link: "https://arxiv.org"
-  },
-  {
-    title: {
-      pt: "Frameworks de Testes Automatizados com Depuração Preditiva",
-      en: "Automated Testing Frameworks with Predictive Debugging"
-    },
-    venue: "ICSE Conference",
-    year: "2024",
-    authors: "R. Romano, E. Watson",
-    link: "https://arxiv.org"
-  },
-  {
-    title: {
-      pt: "Redes Neurais para Padrões de Otimização de Código",
-      en: "Neural Networks for Code Optimization Patterns"
-    },
-    venue: "NeurIPS Workshop",
-    year: "2023",
-    authors: "R. Romano",
-    link: "https://arxiv.org"
+    authors: "R. Romano, M. Miranda, J. Barbieri, P. Ferreira, V. Hugo, P. T. Palomino, D. Ribeiro",
+    link: "https://cidadeintegra.web.app/article-cidade-integra.pdf"
   }
 ];
 
@@ -151,19 +131,27 @@ export const projects: Project[] = [
 export const experiences: Experience[] = [
   {
     role: {
-      pt: "Engenheiro de Software Sênior",
-      en: "Senior Software Engineer"
+      pt: "Estágio em Engenharia de Software",
+      en: "Software Engineer Intern"
     },
-    company: "Tech Solutions Inc.",
-    period: "2024–"
+    company: "Nubank",
+    period: "01/2026 – present"
   },
   {
     role: {
-      pt: "Desenvolvedor Full Stack",
-      en: "Full Stack Developer"
+      pt: "Estágio em Suporte de 2º Nível e Infraestrutura de TI",
+      en: "L2 Support & IT Infrastructure Intern"
     },
-    company: "Digital Innovations",
-    period: "2023–"
+    company: "Louis Dreyfus Company",
+    period: "09/2025 – 01/2026"
+  },
+  {
+    role: {
+      pt: "Monitor de Algoritmos e Lógica de Programação",
+      en: "Monitor of Algorithms and Logic Programming"
+    },
+    company: "FATEC Matão",
+    period: "02/2025 – 12/2025"
   }
 ];
 
@@ -171,13 +159,13 @@ export const experiences: Experience[] = [
 export const education: Education[] = [
   {
     degree: {
-      pt: "Bacharelado em Ciência da Computação",
-      en: "B.Sc. Computer Science"
+      pt: "Tecnólogo em Desenvolvimento de Software Multiplataforma",
+      en: "Technologist in Multiplatform Software Development"
     },
     institution: {
-      pt: "Universidade de São Paulo",
-      en: "University of São Paulo"
+      pt: "FATEC Matão",
+      en: "FATEC Matão"
     },
-    period: "2024–"
+    period: "02/2024 – 12/2026"
   }
 ];

@@ -19,9 +19,9 @@ const Navigation: React.FC = () => {
     <nav className="w-full max-w-3xl mx-auto flex items-center justify-between py-6 text-sm font-sans">
       <button 
         onClick={() => scrollToSection('home')}
-        className="font-serif text-lg font-medium text-foreground hover:text-muted-foreground transition-colors"
+        className="font-serif text-md font-medium text-foreground hover:text-muted-foreground transition-colors"
       >
-        Rafael Romano Silva
+        RAFAEL ROMANO SILVA
       </button>
       
       {/* Desktop Navigation */}
