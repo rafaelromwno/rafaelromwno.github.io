@@ -1,6 +1,3 @@
 # permite que todos os bots rastreiem o site
 User-agent: *
 Allow: /
-
-# especifica o caminho para o sitemap
-Sitemap: https://rafaelromanosilva.vercel.app/sitemap.xml
