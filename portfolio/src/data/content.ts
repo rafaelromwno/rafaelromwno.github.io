@@ -53,9 +53,9 @@ export const translations = {
   
   // sobre
   'about.title': { pt: 'Sobre', en: 'About' },
-  'about.bio': { 
-    pt: 'Nascido em 2006 em Matão, São Paulo. Acredito que o desenvolvimento de software pode ser mais inovador, acessível e simples. Com a missão de criar soluções digitais funcionais e elegantes, busco explorar novas abordagens através da experimentação, sempre priorizando simplicidade e eficiência.',
-    en: 'Born in 2006 in Matão, São Paulo. I believe software development can be more innovative, accessible, and simple. With the mission of creating functional and elegant digital solutions, I seek to explore new approaches through experimentation, always prioritizing simplicity and efficiency.'
+    'about.bio': {
+    pt: 'Nascido em 2006 em Matão, São Paulo. Acredito que tecnologia deve ser simples, acessível e feita para pessoas. Da monitoria de Algoritmos ao suporte a 100+ colaboradores, transformo conceitos em clareza. Hoje, expandindo conhecimento no Nubank, sigo criando e simplificando =D',
+    en: 'Born in 2006 in Matão, São Paulo. I believe technology should be simple, accessible, and people-oriented. From Algorithm tutoring to supporting 100+ collaborators, I turn concepts into clarity. Now expanding my knowledge at Nubank, I keep creating and simplifying =D'
   },
   'about.experience': { pt: 'Experiência', en: 'Experience' },
   'about.education': { pt: 'Educação', en: 'Education' },
@@ -90,40 +90,16 @@ export const publications: Publication[] = [
 export const projects: Project[] = [
   {
     title: {
-      pt: "ML Pipeline Framework",
-      en: "ML Pipeline Framework"
+      pt: "Cidade Integra: Plataforma Colaborativa de Gestão Urbana",
+      en: "Cidade Integra: Collaborative Urban Management Platform"
     },
     description: {
-      pt: "Framework open-source para construir e implantar pipelines de machine learning com testes automatizados e monitoramento.",
-      en: "An open-source framework for building and deploying machine learning pipelines with automated testing and monitoring."
+      pt: "Plataforma digital que conecta cidadãos e autoridades para reportar e resolver problemas urbanos. Promove participação social e cidades mais seguras e sustentáveis, alinhada ao ODS 11 da ONU.",
+      en: "Digital platform connecting citizens and authorities to report and resolve urban issues. Enhances civic engagement and supports safer, more sustainable cities aligned with UN SDG 11."
     },
-    tech: ["Python", "Docker", "Kubernetes"],
-    github: "https://github.com/rafaelromano/ml-pipeline",
-    link: "https://ml-pipeline.dev"
-  },
-  {
-    title: {
-      pt: "Code Analyzer",
-      en: "Code Analyzer"
-    },
-    description: {
-      pt: "Ferramenta de análise estática que usa redes neurais para detectar padrões de código e sugerir otimizações.",
-      en: "Static analysis tool that uses neural networks to detect code patterns and suggest optimizations."
-    },
-    tech: ["TypeScript", "TensorFlow", "Node.js"],
-    github: "https://github.com/rafaelromano/code-analyzer"
-  },
-  {
-    title: {
-      pt: "DevOps Dashboard",
-      en: "DevOps Dashboard"
-    },
-    description: {
-      pt: "Dashboard de monitoramento em tempo real para pipelines CI/CD com detecção preditiva de falhas.",
-      en: "Real-time monitoring dashboard for CI/CD pipelines with predictive failure detection."
-    },
-    tech: ["React", "Go", "PostgreSQL"],
-    link: "https://devops-dash.dev"
+    tech: ["React.js", "Firebase", "C#", "Docker", "Prometheus", "Grafana"],
+    github: "https://github.com/cidade-integra",
+    link: "https://cidadeintegra.web.app"
   }
 ];
 
