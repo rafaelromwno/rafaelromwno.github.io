@@ -36,14 +36,14 @@ const AboutMe: React.FC = () => {
           </h3>
           <div className="space-y-4">
             {experiences.map((exp, index) => (
-              <div key={index} className="flex justify-between items-baseline">
-                <div>
+              <div key={index} className="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1 sm:gap-4">
+                <div className="min-w-0 flex-1">
                   <p className="text-foreground">
                     <TransitionWrapper>{exp.role[language]}</TransitionWrapper>
                   </p>
                   <p className="text-sm text-muted-foreground">{exp.company}</p>
                 </div>
-                <span className="text-sm text-muted-foreground">{exp.period}</span>
+                <span className="text-sm text-muted-foreground shrink-0">{exp.period}</span>
               </div>
             ))}
           </div>
@@ -56,8 +56,8 @@ const AboutMe: React.FC = () => {
           </h3>
           <div className="space-y-4">
             {education.map((edu, index) => (
-              <div key={index} className="flex justify-between items-baseline">
-                <div>
+              <div key={index} className="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1 sm:gap-4">
+                <div className="min-w-0 flex-1">
                   <p className="text-foreground">
                     <TransitionWrapper>{edu.degree[language]}</TransitionWrapper>
                   </p>
@@ -65,7 +65,7 @@ const AboutMe: React.FC = () => {
                     <TransitionWrapper>{edu.institution[language]}</TransitionWrapper>
                   </p>
                 </div>
-                <span className="text-sm text-muted-foreground">{edu.period}</span>
+                <span className="text-sm text-muted-foreground shrink-0">{edu.period}</span>
               </div>
             ))}
           </div>

@@ -1,23 +1,26 @@
-import React from 'react';
-import { Menu, X, Moon, Sun } from 'lucide-react';
+import React, { useState } from 'react';
+import { Menu, Moon, Sun } from 'lucide-react';
 import { useTheme } from 'next-themes';
 import { useLanguage, TransitionWrapper } from '@/contexts/LanguageContext';
 import {
   Sheet,
   SheetContent,
   SheetTrigger,
-  SheetClose,
 } from '@/components/ui/sheet';
 
 const MobileSidebar: React.FC = () => {
   const { theme, setTheme } = useTheme();
   const { language, setLanguage, t } = useLanguage();
+  const [open, setOpen] = useState(false);
 
   const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
+    setOpen(false);
+    setTimeout(() => {
+      const element = document.getElementById(sectionId);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+      }
+    }, 300);
   };
 
   const navItems = [
@@ -27,7 +30,7 @@ const MobileSidebar: React.FC = () => {
   ];
 
   return (
-    <Sheet>
+    <Sheet open={open} onOpenChange={setOpen}>
       <SheetTrigger asChild>
         <button
           className="md:hidden p-2 text-muted-foreground hover:text-foreground transition-colors"
@@ -44,14 +47,13 @@ const MobileSidebar: React.FC = () => {
 
           <nav className="flex flex-col gap-4 flex-1">
             {navItems.map((item) => (
-              <SheetClose key={item.sectionId} asChild>
-                <button
-                  onClick={() => scrollToSection(item.sectionId)}
-                  className="text-left text-muted-foreground hover:text-foreground transition-colors py-2 border-b border-border/50"
-                >
-                  <TransitionWrapper>{t(item.key)}</TransitionWrapper>
-                </button>
-              </SheetClose>
+              <button
+                key={item.sectionId}
+                onClick={() => scrollToSection(item.sectionId)}
+                className="text-left text-muted-foreground hover:text-foreground transition-colors py-2 border-b border-border/50"
+              >
+                <TransitionWrapper>{t(item.key)}</TransitionWrapper>
+              </button>
             ))}
           </nav>
 
