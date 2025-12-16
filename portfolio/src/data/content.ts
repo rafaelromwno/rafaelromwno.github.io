@@ -116,10 +116,10 @@ export const experiences: Experience[] = [
   {
     role: {
       pt: "Estágio em Suporte de 2º Nível e Infraestrutura de TI",
-      en: "L2 Support & IT Infrastructure Intern"
+      en: "IT Support & Infrastructure Intern (Level 2)"
     },
     company: "Louis Dreyfus Company",
-    period: "09/2025 – 01/2026"
+    period: "09/2025 – 12/2025"
   },
   {
     role: {
