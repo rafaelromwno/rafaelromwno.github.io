@@ -17,7 +17,7 @@ export interface Project {
 export interface Experience {
   role: { pt: string; en: string };
   company: string;
-  period: string;
+  period: {pt: string; en: string};
 }
 
 export interface Education {
@@ -54,8 +54,8 @@ export const translations = {
   // sobre
   'about.title': { pt: 'Sobre', en: 'About' },
     'about.bio': {
-    pt: 'Nascido em 2006 em Matão, São Paulo. Acredito que tecnologia deve ser simples, acessível e feita para pessoas. Da monitoria de Algoritmos ao suporte a 100+ colaboradores, transformo conceitos em clareza. Hoje, expandindo conhecimento no Nubank, sigo criando e simplificando =D',
-    en: 'Born in 2006 in Matão, São Paulo. I believe technology should be simple, accessible, and people-oriented. From Algorithm tutoring to supporting 100+ collaborators, I turn concepts into clarity. Now expanding my knowledge at Nubank, I keep creating and simplifying =D'
+    pt: 'Nascido em 2006 em Matão, São Paulo. Acredito que tecnologia deve ser simples, acessível e feita para pessoas. Da monitoria de Algoritmos ao suporte a +100 colaboradores, transformo conceitos em clareza. Hoje, expandindo conhecimento no Nubank, sigo criando e simplificando =D',
+    en: 'Born in 2006 in Matão, São Paulo. I believe technology should be simple, accessible, and people-oriented. From Algorithm tutoring to supporting +100 collaborators, I turn concepts into clarity. Now expanding my knowledge at Nubank, I keep creating and simplifying =D'
   },
   'about.experience': { pt: 'Experiência', en: 'Experience' },
   'about.education': { pt: 'Educação', en: 'Education' },
@@ -111,7 +111,10 @@ export const experiences: Experience[] = [
       en: "Software Engineer Intern"
     },
     company: "Nubank",
-    period: "01/2026 – present"
+    period: {
+      pt: "01/2026 – atual",
+      en: "01/2026 – present"
+    } 
   },
   {
     role: {
@@ -119,7 +122,10 @@ export const experiences: Experience[] = [
       en: "IT Support & Infrastructure Intern (Level 2)"
     },
     company: "Louis Dreyfus Company",
-    period: "09/2025 – 12/2025"
+    period: {
+      pt: "09/2025 – 12/2025",
+      en: "09/2025 – 12/2025"
+    }
   },
   {
     role: {
@@ -127,7 +133,10 @@ export const experiences: Experience[] = [
       en: "Monitor of Algorithms and Logic Programming"
     },
     company: "FATEC Matão",
-    period: "02/2025 – 12/2025"
+    period: {
+      pt: "02/2025 – 12/2025",
+      en: "02/2025 – 12/2025"
+    }
   }
 ];
 

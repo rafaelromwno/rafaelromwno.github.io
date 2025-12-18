@@ -43,7 +43,7 @@ const AboutMe: React.FC = () => {
                   </p>
                   <p className="text-sm text-muted-foreground">{exp.company}</p>
                 </div>
-                <span className="text-sm text-muted-foreground shrink-0">{exp.period}</span>
+                <span className="text-sm text-muted-foreground shrink-0"><TransitionWrapper>{exp.period[language]}</TransitionWrapper></span>
               </div>
             ))}
           </div>
