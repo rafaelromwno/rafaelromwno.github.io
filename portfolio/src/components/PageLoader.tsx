@@ -23,7 +23,6 @@ const PageLoader: React.FC<{ onComplete: () => void }> = ({ onComplete }) => {
           <div className="w-12 h-12 border-2 border-muted rounded-full" />
           <div className="absolute inset-0 w-12 h-12 border-2 border-foreground border-t-transparent rounded-full animate-spin" />
         </div>
-        <p className="text-sm text-muted-foreground font-serif animate-pulse">Loading...</p>
       </div>
     </div>
   );
