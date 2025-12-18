@@ -123,8 +123,8 @@ export const experiences: Experience[] = [
     },
     company: "Louis Dreyfus Company",
     period: {
-      pt: "09/2025 – 12/2025",
-      en: "09/2025 – 12/2025"
+      pt: "09/2025 – 01/2026",
+      en: "09/2025 – 01/2026"
     }
   },
   {
