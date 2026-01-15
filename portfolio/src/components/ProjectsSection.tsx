@@ -25,14 +25,8 @@ const ProjectsSection: React.FC = () => {
         {projects.map((project, index) => (
           <article key={index} className="group space-y-3">
 
-            <a
-              href={project.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block space-y-2"
-            >
               <div className="flex items-start justify-between gap-4">
-                <h3 className="font-serif text-lg text-foreground group-hover:text-muted-foreground transition-colors leading-snug">
+                <h3 className="font-serif text-lg text-foreground">
                   <p><TransitionWrapper>{project.title[language]}</TransitionWrapper></p>
                 </h3>
                 <div className="flex items-center gap-2 flex-shrink-0">
@@ -61,7 +55,6 @@ const ProjectsSection: React.FC = () => {
                 </div>
               </div>
 
-
               <p className="text-muted-foreground text-sm leading-relaxed">
                 <TransitionWrapper>{project.description[language]}</TransitionWrapper>
               </p>
@@ -76,7 +69,7 @@ const ProjectsSection: React.FC = () => {
                   </span>
                 ))}
               </div>
-            </a>
+            
           </article>
         ))}
       </div>

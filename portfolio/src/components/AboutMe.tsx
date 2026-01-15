@@ -65,7 +65,7 @@ const AboutMe: React.FC = () => {
                     <TransitionWrapper>{edu.institution[language]}</TransitionWrapper>
                   </p>
                 </div>
-                <span className="text-sm text-muted-foreground shrink-0">{edu.period}</span>
+                <span className="text-sm text-muted-foreground shrink-0">{edu.period[language]}</span>
               </div>
             ))}
           </div>

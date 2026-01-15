@@ -23,7 +23,7 @@ export interface Experience {
 export interface Education {
   degree: { pt: string; en: string };
   institution: { pt: string; en: string };
-  period: string;
+  period: {pt: string; en: string};
 }
 
 export interface SocialLink {
@@ -41,8 +41,8 @@ export const translations = {
   // hero
   'hero.title': { pt: 'Estudante & Desenvolvedor', en: 'Student & Developer' },
   'hero.description': { 
-    pt: 'Sou um estudante focado em machine learning e engenharia de software. Atualmente explorando a interseção entre IA e fluxos de desenvolvimento.',
-    en: "I'm a student focused on machine learning and software engineering. Currently exploring the intersection of AI and development workflows."
+    pt: 'Sou um estudante focado em engenharia de software e machine learning. Atualmente explorando a interseção entre IA e fluxos de desenvolvimento.',
+    en: "I'm a student focused on software engineering and machine learning. Currently exploring the intersection of AI and development workflows."
   },
   
   // projetos
@@ -112,8 +112,8 @@ export const experiences: Experience[] = [
     },
     company: "Nubank",
     period: {
-      pt: "01/2026 – atual",
-      en: "01/2026 – present"
+      pt: "Jan 2026 – Atual",
+      en: "Jan 2026 – Present"
     } 
   },
   {
@@ -123,8 +123,8 @@ export const experiences: Experience[] = [
     },
     company: "Louis Dreyfus Company",
     period: {
-      pt: "09/2025 – 01/2026",
-      en: "09/2025 – 01/2026"
+      pt: "Set 2025 – Jan 2026",
+      en: "Sep 2025 – Jan 2026"
     }
   },
   {
@@ -134,8 +134,8 @@ export const experiences: Experience[] = [
     },
     company: "FATEC Matão",
     period: {
-      pt: "02/2025 – 12/2025",
-      en: "02/2025 – 12/2025"
+      pt: "Fev 2025 – Dez 2025",
+      en: "Feb 2025 – Dec 2025"
     }
   }
 ];
@@ -151,6 +151,9 @@ export const education: Education[] = [
       pt: "FATEC Matão",
       en: "FATEC Matão"
     },
-    period: "02/2024 – 12/2026"
+    period: {
+      pt: "Fev 2024 – Dez 2026",
+      en: "Feb 2024 – Dec 2026"
+    }
   }
 ];
