@@ -42,9 +42,9 @@ const pt = {
   'a11y.demo': 'Abrir projeto',
 
   'footer.location': 'São Paulo, Brasil',
-  'footer.copyright': '© 2026 Rafael Romano Silva',
+  'footer.copyright': '© 2026 Rafael Romano',
 
-  'seo.title': 'Rafael Romano Silva | Software Engineer Intern no Nubank',
+  'seo.title': 'Rafael Romano | Software Engineer Intern no Nubank',
   'seo.description':
     'Engenheiro de software focado em sistemas distribuídos (Clojure, Kafka, Flutter) e IA aplicada. Estagiário no Nubank e pesquisador em modelos de linguagem pequenos.',
 } as const
@@ -95,9 +95,9 @@ const en: Record<TranslationKey, string> = {
   'a11y.demo': 'Open project',
 
   'footer.location': 'São Paulo, Brazil',
-  'footer.copyright': '© 2026 Rafael Romano Silva',
+  'footer.copyright': '© 2026 Rafael Romano',
 
-  'seo.title': 'Rafael Romano Silva | Software Engineer Intern at Nubank',
+  'seo.title': 'Rafael Romano | Software Engineer Intern at Nubank',
   'seo.description':
     'Software engineer focused on distributed systems (Clojure, Kafka, Flutter) and applied AI. Intern at Nubank and researcher on small language models.',
 }

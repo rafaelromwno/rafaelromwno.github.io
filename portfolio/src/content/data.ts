@@ -10,7 +10,7 @@ import {
 } from './schema'
 
 export const profile = profileSchema.parse({
-  name: 'Rafael Romano Silva',
+  name: 'Rafael Romano',
   handle: 'rafaelromwno',
   email: 'romanosilvarafael@gmail.com',
   links: [
