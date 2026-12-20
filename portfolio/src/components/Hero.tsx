@@ -30,11 +30,11 @@ export function Hero() {
         </p>
         <p className="text-sm text-muted-foreground">{t('hero.now')}</p>
 
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-3 pt-2 text-sm">
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-1 pt-2 text-sm">
           <a
             href={profile.cv[language]}
             download
-            className="inline-flex items-center gap-2 rounded-md bg-foreground px-4 py-2 font-medium text-background transition-opacity hover:opacity-85"
+            className="inline-flex min-h-11 items-center gap-2 rounded-md bg-foreground px-4 py-2 font-medium text-background transition-opacity hover:opacity-85"
           >
             <Download className="h-4 w-4" aria-hidden />
             {t('hero.cv')}
@@ -45,7 +45,7 @@ export function Hero() {
               href={link.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground"
+              className="inline-flex min-h-11 items-center gap-1 text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground"
             >
               {link.label}
               <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
@@ -53,7 +53,7 @@ export function Hero() {
           ))}
           <a
             href={`mailto:${profile.email}`}
-            className="text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground"
+            className="inline-flex min-h-11 min-w-11 items-center text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground"
           >
             Email
           </a>

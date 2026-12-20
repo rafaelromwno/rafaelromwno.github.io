@@ -23,7 +23,7 @@ export function ScrollToTop() {
           exit={{ opacity: 0, y: 12 }}
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           aria-label={t('a11y.scrollTop')}
-          className="fixed right-6 bottom-6 rounded-full bg-foreground p-3 text-background shadow-lg transition-transform hover:scale-105"
+          className="fixed right-4 bottom-4 rounded-full bg-foreground p-3.5 text-background shadow-lg transition-transform hover:scale-105"
         >
           <ArrowUp className="h-4 w-4" />
         </motion.button>

@@ -22,7 +22,7 @@ export function Navigation({ onOpenPalette }: { onOpenPalette: () => void }) {
       <button
         onClick={() => goToSection('home')}
         aria-label={profile.name}
-        className="transition-opacity hover:opacity-70"
+        className="-my-2 py-2 transition-opacity hover:opacity-70"
       >
         <Wordmark />
       </button>
@@ -62,11 +62,11 @@ export function Navigation({ onOpenPalette }: { onOpenPalette: () => void }) {
         <button
           onClick={toggleLanguage}
           aria-label={t('a11y.toggleLanguage')}
-          className="rounded-sm border px-2 py-1 text-xs font-medium"
+          className="grid h-11 min-w-11 place-items-center rounded-sm text-xs font-medium"
         >
-          {language === 'pt' ? 'EN' : 'PT'}
+          <span className="rounded-sm border px-2 py-1">{language === 'pt' ? 'EN' : 'PT'}</span>
         </button>
-        <button onClick={onOpenPalette} aria-label={t('a11y.openMenu')} className="p-1">
+        <button onClick={onOpenPalette} aria-label={t('a11y.openMenu')} className="grid h-11 w-11 place-items-center">
           <Menu className="h-5 w-5" aria-hidden />
         </button>
       </div>

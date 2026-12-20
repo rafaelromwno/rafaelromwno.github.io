@@ -14,14 +14,14 @@ export function Projects() {
           <li key={project.title.en} className="space-y-3">
             <div className="flex items-start justify-between gap-4">
               <h3 className="font-serif text-lg">{tr(project.title)}</h3>
-              <div className="flex shrink-0 items-center gap-3 text-muted-foreground">
+              <div className="-mt-3 -mr-3 flex shrink-0 items-center text-muted-foreground">
                 {project.github && (
                   <a
                     href={project.github}
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={t('a11y.repo')}
-                    className="transition-colors hover:text-foreground"
+                    className="grid h-11 w-11 place-items-center transition-colors hover:text-foreground"
                   >
                     <Github className="h-4 w-4" />
                   </a>
@@ -32,7 +32,7 @@ export function Projects() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={t('a11y.demo')}
-                    className="transition-colors hover:text-foreground"
+                    className="grid h-11 w-11 place-items-center transition-colors hover:text-foreground"
                   >
                     <ArrowUpRight className="h-4 w-4" />
                   </a>
