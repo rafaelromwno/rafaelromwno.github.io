@@ -1,28 +1,14 @@
-import React, { useState, useEffect } from 'react';
+import { motion, useScroll, useSpring } from 'motion/react'
 
-const ScrollProgress: React.FC = () => {
-  const [progress, setProgress] = useState(0);
-
-  useEffect(() => {
-    const updateProgress = () => {
-      const scrollTop = window.scrollY;
-      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const scrollPercent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-      setProgress(scrollPercent);
-    };
-
-    window.addEventListener('scroll', updateProgress);
-    return () => window.removeEventListener('scroll', updateProgress);
-  }, []);
+export function ScrollProgress() {
+  const { scrollYProgress } = useScroll()
+  const scaleX = useSpring(scrollYProgress, { stiffness: 120, damping: 30, restDelta: 0.001 })
 
   return (
-    <div className="fixed top-0 left-0 w-full h-1 bg-muted z-50">
-      <div
-        className="h-full bg-foreground transition-all duration-150 ease-out"
-        style={{ width: `${progress}%` }}
-      />
-    </div>
-  );
-};
-
-export default ScrollProgress;
+    <motion.div
+      aria-hidden
+      style={{ scaleX }}
+      className="fixed top-0 left-0 z-40 h-0.5 w-full origin-left bg-accent"
+    />
+  )
+}

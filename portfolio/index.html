@@ -1,31 +1,47 @@
 <!doctype html>
-<html lang="pt-br">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#161413" media="(prefers-color-scheme: dark)" />
 
-    <!-- basic seo -->
-    <title>Rafael Romano Silva | Estudante & Desenvolvedor</title>
-    <meta name="description" content="Explore os projetos acadêmicos e profissionais de Rafael, destacando pesquisa, desenvolvimento de software e aprendizado contínuo em tecnologia." />
+    <title>Rafael Romano Silva | Software Engineer Intern no Nubank</title>
+    <meta name="description" content="Engenheiro de software focado em sistemas distribuídos (Clojure, Kafka, Flutter) e IA aplicada. Estagiário no Nubank e pesquisador em modelos de linguagem pequenos." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://rafaelromanosilva.vercel.app" />
 
-    <!-- social media -->
-    <meta property="og:title" content="Rafael Romano Silva – Estudante e Desenvolvedor" />
-    <meta property="og:description" content="Explore os projetos acadêmicos e profissionais de Rafael, destacando pesquisa, desenvolvimento de software e aprendizado contínuo em tecnologia." />
+    <meta property="og:title" content="Rafael Romano Silva | Software Engineer Intern no Nubank" />
+    <meta property="og:description" content="Engenheiro de software focado em sistemas distribuídos (Clojure, Kafka, Flutter) e IA aplicada. Estagiário no Nubank e pesquisador em modelos de linguagem pequenos." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://rafaelromanosilva.vercel.app" />
+    <meta property="og:image" content="https://rafaelromanosilva.vercel.app/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
 
-    <!-- favicon -->
-    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Rafael Romano Silva",
+        "alternateName": "rafaelromwno",
+        "jobTitle": "Software Engineer Intern",
+        "worksFor": { "@type": "Organization", "name": "Nubank" },
+        "alumniOf": "Fatec Matão",
+        "url": "https://rafaelromanosilva.vercel.app",
+        "sameAs": [
+          "https://github.com/rafaelromwno",
+          "https://www.linkedin.com/in/rafaelromwno/"
+        ],
+        "knowsAbout": ["Clojure", "Apache Kafka", "Distributed Systems", "Flutter", "LLM Evaluation"]
+      }
+    </script>
   </head>
   <body>
-
-    <noscript>Você precisa ativar o JavaScript para visualizar este site :D</noscript>
-
+    <noscript>Você precisa ativar o JavaScript para visualizar este site.</noscript>
     <div id="root"></div>
-    
     <script type="module" src="/src/main.tsx"></script>
-
   </body>
 </html>

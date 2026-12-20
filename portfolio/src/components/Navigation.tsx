@@ -1,74 +1,75 @@
-import React from 'react';
-import { Moon, Sun } from 'lucide-react';
-import { useTheme } from 'next-themes';
-import { useLanguage, TransitionWrapper } from '@/contexts/LanguageContext';
-import MobileSidebar from './MobileSidebar';
+import { Command, Menu, Moon, Sun } from 'lucide-react'
+import { useTheme } from 'next-themes'
+import { profile } from '@/content/data'
+import { goToSection, type SectionId } from '@/hooks/use-section-shortcuts'
+import { useLanguage } from '@/i18n/context'
+import type { TranslationKey } from '@/i18n/dictionary'
+import { Wordmark } from './Wordmark'
 
-const Navigation: React.FC = () => {
-  const { theme, setTheme } = useTheme();
-  const { language, setLanguage, t } = useLanguage();
+const links: { id: SectionId; label: TranslationKey }[] = [
+  { id: 'experience', label: 'nav.experience' },
+  { id: 'research', label: 'nav.research' },
+  { id: 'projects', label: 'nav.projects' },
+  { id: 'about', label: 'nav.about' },
+]
 
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
+export function Navigation({ onOpenPalette }: { onOpenPalette: () => void }) {
+  const { t, language, toggleLanguage } = useLanguage()
+  const { resolvedTheme, setTheme } = useTheme()
 
   return (
-    <nav className="w-full max-w-3xl mx-auto flex items-center justify-between py-6 text-sm font-sans">
-      <button 
-        onClick={() => scrollToSection('home')}
-        className="font-serif text-md font-medium text-foreground hover:text-muted-foreground transition-colors"
+    <nav className="mx-auto flex w-full max-w-3xl items-center justify-between py-6 text-sm">
+      <button
+        onClick={() => goToSection('home')}
+        aria-label={profile.name}
+        className="transition-opacity hover:opacity-70"
       >
-        RAFAEL ROMANO SILVA
+        <Wordmark />
       </button>
-      
-      {/* Desktop Navigation */}
-      <div className="hidden md:flex items-center gap-6 text-muted-foreground">
-        <button 
-          onClick={() => scrollToSection('projects')}
-          className="hover:text-foreground transition-colors"
-        >
-          <TransitionWrapper>{t('nav.projects')}</TransitionWrapper>
-        </button>
-        <button 
-          onClick={() => scrollToSection('research')}
-          className="hover:text-foreground transition-colors"
-        >
-          <TransitionWrapper>{t('nav.research')}</TransitionWrapper>
-        </button>
-        <button 
-          onClick={() => scrollToSection('about')}
-          className="hover:text-foreground transition-colors"
-        >
-          <TransitionWrapper>{t('nav.about')}</TransitionWrapper>
-        </button>
-        
-        {/* Language Toggle */}
+
+      <div className="hidden items-center gap-6 text-muted-foreground md:flex">
+        {links.map((link) => (
+          <button key={link.id} onClick={() => goToSection(link.id)} className="transition-colors hover:text-foreground">
+            {t(link.label)}
+          </button>
+        ))}
+
         <button
-          onClick={() => setLanguage(language === 'pt' ? 'en' : 'pt')}
-          className="px-2 py-1 text-xs font-medium border border-border rounded hover:bg-secondary transition-colors"
-          aria-label="Toggle language"
+          onClick={onOpenPalette}
+          aria-label={t('palette.hint')}
+          className="flex items-center gap-1.5 rounded-sm border px-2 py-1 text-xs transition-colors hover:bg-secondary"
+        >
+          <Command className="h-3 w-3" aria-hidden />K
+        </button>
+        <button
+          onClick={toggleLanguage}
+          aria-label={t('a11y.toggleLanguage')}
+          className="rounded-sm border px-2 py-1 text-xs font-medium transition-colors hover:bg-secondary"
         >
           {language === 'pt' ? 'EN' : 'PT'}
         </button>
-        
-        {/* Theme Toggle */}
         <button
-          onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
-          className="relative p-2 hover:text-foreground transition-colors"
-          aria-label="Toggle theme"
+          onClick={() => setTheme(resolvedTheme === 'dark' ? 'light' : 'dark')}
+          aria-label={t('a11y.toggleTheme')}
+          className="p-1 transition-colors hover:text-foreground"
         >
-          <Sun className="h-4 w-4 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
-          <Moon className="absolute top-2 left-2 h-4 w-4 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
+          <Sun className="hidden h-4 w-4 dark:block" aria-hidden />
+          <Moon className="h-4 w-4 dark:hidden" aria-hidden />
         </button>
       </div>
 
-      {/* Mobile Navigation */}
-      <MobileSidebar />
+      <div className="flex items-center gap-3 text-muted-foreground md:hidden">
+        <button
+          onClick={toggleLanguage}
+          aria-label={t('a11y.toggleLanguage')}
+          className="rounded-sm border px-2 py-1 text-xs font-medium"
+        >
+          {language === 'pt' ? 'EN' : 'PT'}
+        </button>
+        <button onClick={onOpenPalette} aria-label={t('a11y.openMenu')} className="p-1">
+          <Menu className="h-5 w-5" aria-hidden />
+        </button>
+      </div>
     </nav>
-  );
-};
-
-export default Navigation;
+  )
+}

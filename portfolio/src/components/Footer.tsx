@@ -1,17 +1,18 @@
-import React from 'react';
-import { useLanguage, TransitionWrapper } from '@/contexts/LanguageContext';
+import { useLanguage } from '@/i18n/context'
+import { Wordmark } from './Wordmark'
 
-const Footer: React.FC = () => {
-  const { t } = useLanguage();
+export function Footer() {
+  const { t } = useLanguage()
 
   return (
-    <footer className="w-full max-w-3xl mx-auto py-12 border-t border-border">
+    <footer className="mx-auto w-full max-w-3xl border-t py-10">
       <div className="flex items-center justify-between text-sm text-muted-foreground">
-        <span><TransitionWrapper>{t('footer.copyright')}</TransitionWrapper></span>
-        <span><TransitionWrapper>{t('footer.location')}</TransitionWrapper></span>
+        <span className="flex items-center gap-4">
+          <Wordmark />
+          <span>{t('footer.copyright')}</span>
+        </span>
+        <span>{t('footer.location')}</span>
       </div>
     </footer>
-  );
-};
-
-export default Footer;
+  )
+}

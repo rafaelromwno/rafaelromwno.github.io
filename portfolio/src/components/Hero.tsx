@@ -1,47 +1,78 @@
-import React from 'react';
-import { useLanguage, TransitionWrapper } from '@/contexts/LanguageContext';
-import { useInView } from '@/hooks/use-in-view';
-import { socialLinks } from '@/data/content';
+import { ArrowUpRight, Download } from 'lucide-react'
+import { motion } from 'motion/react'
+import { profile } from '@/content/data'
+import { useLanguage } from '@/i18n/context'
 
-const Hero: React.FC = () => {
-  const { t } = useLanguage();
-  const { ref, isInView } = useInView<HTMLElement>();
+export function Hero() {
+  const { t, tr, language } = useLanguage()
 
   return (
-    <section 
-      ref={ref}
-      id="home" 
-      tabIndex={-1} 
-      aria-labelledby="hero-title" 
-      className={`w-full max-w-3xl mx-auto py-24 md:py-32 outline-none transition-all duration-700 ${
-        isInView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-      }`}
+    <section
+      id="home"
+      tabIndex={-1}
+      aria-labelledby="hero-title"
+      className="mx-auto w-full max-w-3xl py-20 outline-none md:py-28"
     >
-      <div className="space-y-6">
-        <h1 id="hero-title" className="text-4xl md:text-5xl font-serif font-medium text-foreground leading-tight">
-          <TransitionWrapper>{t('hero.title')}</TransitionWrapper>
-        </h1>
-        
-        <p className="text-lg md:text-xl text-muted-foreground leading-relaxed max-w-2xl font-serif">
-          <TransitionWrapper>{t('hero.description')}</TransitionWrapper>
+      <motion.div
+        initial={{ opacity: 0, y: 12 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6, ease: 'easeOut' }}
+        className="space-y-6"
+      >
+        <p className="text-sm text-muted-foreground">
+          {profile.name} <span className="text-accent">@{profile.handle}</span>
         </p>
-        
-        <div className="flex items-center gap-6 pt-4 text-sm text-muted-foreground">
-          {socialLinks.map((link) => (
+        <h1 id="hero-title" className="text-4xl leading-tight font-medium md:text-5xl">
+          {t('hero.role')}
+        </h1>
+        <p className="max-w-2xl font-serif text-lg leading-relaxed text-muted-foreground md:text-xl">
+          {t('hero.subtitle')}
+        </p>
+        <p className="text-sm text-muted-foreground">{t('hero.now')}</p>
+
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3 pt-2 text-sm">
+          <a
+            href={profile.cv[language]}
+            download
+            className="inline-flex items-center gap-2 rounded-md bg-foreground px-4 py-2 font-medium text-background transition-opacity hover:opacity-85"
+          >
+            <Download className="h-4 w-4" aria-hidden />
+            {t('hero.cv')}
+          </a>
+          {profile.links.map((link) => (
             <a
               key={link.label}
               href={link.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-foreground transition-colors underline underline-offset-4"
+              className="inline-flex items-center gap-1 text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground"
             >
               {link.label}
+              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden />
             </a>
           ))}
+          <a
+            href={`mailto:${profile.email}`}
+            className="text-muted-foreground underline underline-offset-4 transition-colors hover:text-foreground"
+          >
+            Email
+          </a>
         </div>
-      </div>
-    </section>
-  );
-};
+      </motion.div>
 
-export default Hero;
+      <motion.dl
+        initial={{ opacity: 0, y: 12 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6, delay: 0.15, ease: 'easeOut' }}
+        className="mt-14 grid gap-6 border-t pt-8 sm:grid-cols-3"
+      >
+        {profile.metrics.map((metric) => (
+          <div key={metric.value} className="space-y-1">
+            <dt className="font-serif text-3xl font-medium text-accent">{metric.value}</dt>
+            <dd className="text-sm leading-snug text-muted-foreground">{tr(metric.label)}</dd>
+          </div>
+        ))}
+      </motion.dl>
+    </section>
+  )
+}

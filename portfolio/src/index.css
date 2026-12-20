@@ -1,109 +1,67 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/eb-garamond";
 
-@layer base {
-  :root {
-    --background: 40 20% 98%;
-    --foreground: 20 10% 15%;
+@custom-variant dark (&:where(.dark, .dark *));
 
-    --card: 40 20% 98%;
-    --card-foreground: 20 10% 15%;
+@theme {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-serif: "EB Garamond Variable", Georgia, serif;
 
-    --popover: 40 20% 98%;
-    --popover-foreground: 20 10% 15%;
+  --color-background: hsl(40 20% 98%);
+  --color-foreground: hsl(20 10% 15%);
+  --color-secondary: hsl(40 15% 94%);
+  --color-muted: hsl(40 15% 94%);
+  --color-muted-foreground: hsl(20 8% 42%);
+  --color-border: hsl(40 10% 88%);
+  --color-ring: hsl(20 10% 15%);
+  --color-accent: hsl(214 100% 33%);
 
-    --primary: 20 10% 15%;
-    --primary-foreground: 40 20% 98%;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+}
 
-    --secondary: 40 15% 94%;
-    --secondary-foreground: 20 10% 15%;
-
-    --muted: 40 15% 94%;
-    --muted-foreground: 20 8% 45%;
-
-    --accent: 40 15% 94%;
-    --accent-foreground: 20 10% 15%;
-
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 40 20% 98%;
-
-    --border: 40 10% 88%;
-    --input: 40 10% 88%;
-    --ring: 20 10% 15%;
-
-    --radius: 0.25rem;
-
-    /* Typography */
-    --font-serif: 'EB Garamond', Georgia, serif;
-    --font-sans: 'Inter', system-ui, sans-serif;
-  }
-
-  .dark {
-    --background: 20 10% 8%;
-    --foreground: 40 15% 92%;
-
-    --card: 20 10% 10%;
-    --card-foreground: 40 15% 92%;
-
-    --popover: 20 10% 10%;
-    --popover-foreground: 40 15% 92%;
-
-    --primary: 40 15% 92%;
-    --primary-foreground: 20 10% 8%;
-
-    --secondary: 20 8% 15%;
-    --secondary-foreground: 40 15% 92%;
-
-    --muted: 20 8% 15%;
-    --muted-foreground: 40 10% 60%;
-
-    --accent: 20 8% 15%;
-    --accent-foreground: 40 15% 92%;
-
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 40 15% 92%;
-
-    --border: 20 8% 20%;
-    --input: 20 8% 20%;
-    --ring: 40 15% 80%;
-  }
+.dark {
+  --color-background: hsl(20 10% 8%);
+  --color-foreground: hsl(40 15% 92%);
+  --color-secondary: hsl(20 8% 15%);
+  --color-muted: hsl(20 8% 15%);
+  --color-muted-foreground: hsl(40 10% 62%);
+  --color-border: hsl(20 8% 20%);
+  --color-ring: hsl(40 15% 80%);
+  --color-accent: hsl(214 90% 70%);
 }
 
 @layer base {
   * {
-    @apply border-border;
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4rem;
+    color-scheme: light;
+  }
+
+  html.dark {
+    color-scheme: dark;
   }
 
   body {
-    @apply bg-background text-foreground antialiased;
-    font-family: var(--font-sans);
+    @apply bg-background text-foreground font-sans antialiased;
   }
 
-  h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-serif);
-    @apply tracking-tight;
-  }
-}
-
-@layer utilities {
-  .font-serif {
-    font-family: var(--font-serif);
+  h1, h2, h3 {
+    @apply font-serif tracking-tight;
   }
 
-  .font-sans {
-    font-family: var(--font-sans);
-  }
-}
-
-/* Accessibility - Focus visible styles */
-@layer base {
-  *:focus-visible {
+  :focus-visible {
     @apply outline-2 outline-offset-2 outline-ring;
   }
 
-  button:focus-visible,
-  a:focus-visible {
-    @apply ring-2 ring-ring ring-offset-2 ring-offset-background rounded-sm;
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
   }
 }
