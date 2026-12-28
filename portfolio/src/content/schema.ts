@@ -6,12 +6,12 @@ export type Language = (typeof languages)[number]
 const localized = z.object({ pt: z.string().min(1), en: z.string().min(1) })
 export type Localized = z.infer<typeof localized>
 
-const url = z.string().url()
+const url = z.url()
 
 export const profileSchema = z.object({
   name: z.string(),
   handle: z.string(),
-  email: z.string().email(),
+  email: z.email(),
   links: z.array(z.object({ label: z.string(), url })).min(1),
   cv: z.object({ pt: z.string(), en: z.string() }),
   metrics: z
