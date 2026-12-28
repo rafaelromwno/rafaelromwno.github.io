@@ -19,7 +19,7 @@ const pt = {
   'section.languages': 'Idiomas',
 
   'about.bio':
-    'De Matão, São Paulo. Acredito que tecnologia deve ser simples, acessível e feita para pessoas. Da monitoria de Algoritmos ao suporte a mais de 100 colaboradores, transformo conceitos em clareza. Hoje, construindo no Nubank, sigo criando e simplificando.',
+    'Sou de Matão, no interior de São Paulo. Comecei explicando Algoritmos como monitor e depois dei suporte a mais de 100 colaboradores. Foi assim que aprendi a ouvir o problema antes de pensar na solução. Hoje levo esse hábito para a engenharia no Nubank.',
 
   'palette.hint': 'Atalhos',
   'palette.placeholder': 'Buscar seção ou ação...',
@@ -73,7 +73,7 @@ const en: Record<TranslationKey, string> = {
   'section.languages': 'Languages',
 
   'about.bio':
-    'From Matão, São Paulo. I believe technology should be simple, accessible and built for people. From tutoring Algorithms to supporting 100+ colleagues, I turn concepts into clarity. Now building at Nubank, I keep creating and simplifying.',
+    'I am from Matão, a town in the countryside of São Paulo. I started out explaining Algorithms as a teaching assistant and later supported more than 100 employees. That is how I learned to listen to the problem before thinking about the solution. Today I bring that habit to engineering at Nubank.',
 
   'palette.hint': 'Shortcuts',
   'palette.placeholder': 'Search a section or action...',
