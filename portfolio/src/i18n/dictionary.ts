@@ -40,6 +40,7 @@ const pt = {
   'a11y.openMenu': 'Abrir menu',
   'a11y.repo': 'Repositório no GitHub',
   'a11y.demo': 'Abrir projeto',
+  'a11y.avatar': 'Caricatura de Rafael Romano',
 
   'footer.location': 'São Paulo, Brasil',
   'footer.copyright': '© 2026 Rafael Romano',
@@ -93,6 +94,7 @@ const en: Record<TranslationKey, string> = {
   'a11y.openMenu': 'Open menu',
   'a11y.repo': 'GitHub repository',
   'a11y.demo': 'Open project',
+  'a11y.avatar': 'Cartoon portrait of Rafael Romano',
 
   'footer.location': 'São Paulo, Brazil',
   'footer.copyright': '© 2026 Rafael Romano',

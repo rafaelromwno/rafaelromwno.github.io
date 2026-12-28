@@ -2,6 +2,8 @@ import { ArrowUpRight, Download } from 'lucide-react'
 import { motion } from 'motion/react'
 import { profile } from '@/content/data'
 import { useLanguage } from '@/i18n/context'
+import { Avatar } from './Avatar'
+import { SketchMotion } from './SketchMotion'
 
 export function Hero() {
   const { t, tr, language } = useLanguage()
@@ -19,15 +21,22 @@ export function Hero() {
         transition={{ duration: 0.6, ease: 'easeOut' }}
         className="space-y-6"
       >
-        <p className="text-sm text-muted-foreground">
-          {profile.name} <span className="text-accent">@{profile.handle}</span>
-        </p>
-        <h1 id="hero-title" className="text-4xl leading-tight font-medium md:text-5xl">
-          {t('hero.role')}
-        </h1>
-        <p className="max-w-2xl font-serif text-lg leading-relaxed text-muted-foreground md:text-xl">
-          {t('hero.subtitle')}
-        </p>
+        <div className="flex flex-col-reverse items-start gap-6 md:flex-row md:items-center md:justify-between md:gap-10">
+          <div className="space-y-6">
+            <p className="text-sm text-muted-foreground">
+              {profile.name} <span className="text-accent">@{profile.handle}</span>
+            </p>
+            <h1 id="hero-title" className="text-4xl leading-tight font-medium md:text-5xl">
+              {t('hero.role')}
+            </h1>
+            <p className="max-w-2xl font-serif text-lg leading-relaxed text-muted-foreground md:text-xl">
+              {t('hero.subtitle')}
+            </p>
+          </div>
+          <SketchMotion>
+            <Avatar label={t('a11y.avatar')} className="w-32 md:w-56" />
+          </SketchMotion>
+        </div>
         <p className="text-sm text-muted-foreground">{t('hero.now')}</p>
 
         <div className="flex flex-wrap items-center gap-x-6 gap-y-1 pt-2 text-sm">

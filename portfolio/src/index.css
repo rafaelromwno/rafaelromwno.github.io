@@ -65,3 +65,34 @@
     }
   }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .sketch-draw {
+    animation: sketch-draw 1.4s ease-out both;
+  }
+
+  .sketch-boil {
+    animation: sketch-boil 0.45s steps(1) infinite;
+  }
+}
+
+@keyframes sketch-draw {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+
+@keyframes sketch-boil {
+  0% {
+    filter: url('#boil-1');
+  }
+  33% {
+    filter: url('#boil-2');
+  }
+  66% {
+    filter: url('#boil-3');
+  }
+}
