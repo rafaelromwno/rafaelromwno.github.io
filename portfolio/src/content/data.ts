@@ -155,6 +155,19 @@ export const research = z.array(researchSchema).parse([
 export const projects = z.array(projectSchema).parse([
   {
     title: {
+      pt: 'Revisão de parceiros: Fatec Matão x University of Florida (COIL)',
+      en: 'Partner review: Fatec Matão x University of Florida (COIL)',
+    },
+    description: {
+      pt: 'Revisão de usabilidade, acessibilidade e segurança de dois produtos de estudantes dos EUA, em um time de 3. Abri 18 issues no GitHub e 14 foram resolvidas.',
+      en: 'Usability, accessibility and security review of two US student products, in a team of 3. I opened 18 GitHub issues and 14 were resolved as completed.',
+    },
+    tags: ['OWASP', 'Nielsen Heuristics', 'Accessibility'],
+    github: 'https://github.com/carsonful/SecondOpinion/issues?q=author%3Arafaelromwno',
+    link: 'https://github.com/NicolasSlenko/Vistern/issues?q=author%3Arafaelromwno',
+  },
+  {
+    title: {
       pt: 'Cidade Integra: plataforma colaborativa de gestão urbana',
       en: 'Cidade Integra: collaborative urban management platform',
     },
